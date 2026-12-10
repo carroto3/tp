@@ -24,6 +24,7 @@
 ├── lab04/
 ├── lab05/
 ├── lab06/
+├── lab07/
 ├── .gitignore
 └── README.md
 ```
@@ -38,4 +39,5 @@
 | Лабораторная работа №4 | `lab04/` | `cd lab04/src && python main.py` |
 | Лабораторная работа №5 | `lab05/` | `cd lab05/src && python main.py` |
 | Лабораторная работа №6 | `lab06/` | `cd lab06/src && python -m unittest -v` |
+| Лабораторная работа №7 | `lab07/` | `cd lab07/src && python main.py` |
 
